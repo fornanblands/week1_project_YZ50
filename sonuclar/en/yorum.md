@@ -1,0 +1,3 @@
+“The first time I” ile başlayan ilk örnekte “anticipatedPast” ve “forgottenoks” gibi birbirine yapışmış parçalar vardı. 25. adımda “of”, “in” ve “the” göze çarpıyor. Son örnekte başlangıcı çıkardıktan sonra tek başına geçen “the” sözcüğünü 14 kez saydım. Kayıp düştü ama model hâlâ cümleyi tamamlayamadı.
+
+En büyük değişim ilk 25 adımda oldu. Doğrulama kaybı bu bölümde 10,9532’den 8,1693’e, sonraki 75 adımda ise 7,7501’e indi. HellaSwag’de 249 doğruyla rastgele seçimin beklenen 250 doğrusuna çok yakınım. İki modelin de doğru yanıtladığı 109 soru var. Yalnız hazır modelin bildiği 227, yalnız yeni modelin bildiği 140 soru var. Aradaki 87 soruluk fark buradan geliyor.

@@ -1,0 +1,49 @@
+{
+  "run_id": "1c4fb84605c64df0b28342bed63afd33",
+  "dataset": {
+    "source": "fineweb2-tr",
+    "tokenizer": "gpt2",
+    "val_tokens": 2000000,
+    "train_tokens": 18000000,
+    "shards": 10
+  },
+  "settings": {
+    "data": "data/tr",
+    "model": "gpt2",
+    "batch_size": 4,
+    "seq_len": 128,
+    "grad_accum": 1,
+    "prompt": "Türkiye'nin en",
+    "lr": 0.0003,
+    "warmup_steps": 10,
+    "weight_decay": 0.1,
+    "seed": 1337,
+    "val_batches": 4
+  },
+  "torch": "2.15.0+cpu",
+  "val_targets": 2048,
+  "train_seconds": 150.08945219899715,
+  "avg_tok_per_sec": 341.1299012012924,
+  "last_train_loss": 5.083693981170654,
+  "mean_window": 20,
+  "data": "data/tr",
+  "device": "CPU",
+  "dtype": "torch.float32",
+  "compile": false,
+  "params": 124475904,
+  "config": {
+    "block_size": 1024,
+    "vocab_size": 50304,
+    "n_layer": 12,
+    "n_head": 12,
+    "n_embd": 768
+  },
+  "steps": 100,
+  "tokens_per_step": 512,
+  "tokens_seen": 51200,
+  "epochs_completed": 0,
+  "train_minutes": 2.501490869983286,
+  "tok_per_sec": 343.81793377118754,
+  "train_loss": 5.817443108558654,
+  "val_loss": 6.05242657661438
+}

@@ -1,0 +1,10 @@
+torch>=2.4
+numpy>=1.26
+tiktoken>=0.7
+datasets>=3,<5
+huggingface-hub>=0.26,<1
+pyarrow>=17
+transformers>=4.45,<5
+matplotlib>=3.7
+tqdm
+pytest>=7

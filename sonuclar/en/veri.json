@@ -1,0 +1,7 @@
+{
+  "source": "fineweb-edu",
+  "tokenizer": "gpt2",
+  "val_tokens": 2000000,
+  "train_tokens": 18000000,
+  "shards": 10
+}
